@@ -20,6 +20,6 @@ The LAC plugin is more than just a simple popup. It's a complete, production-rea
 * [[How to Contribute]]: Guidelines for submitting bug reports, feature requests, or pull requests.
 * [[Translating the Plugin]]: Learn how to provide new language files for the plugin.
 * Developer Documentation (in Repo): For the deepest architectural insights, see the project's core documentation within the [main repository](https://www.google.com/search?q=https://github.com/kontentwave/piwigo-lac-plugin):
-> * Project Sheet (lac_project_sheet.md): The complete "as-built" technical specification.
+> * Project Sheet (`lac_project_sheet.md`): The complete "as-built" technical specification.
 > * Architectural Decision Records (ADRs): The rationale behind key technical decisions.
 > * BDD Feature Files: The executable specifications that guided development.
